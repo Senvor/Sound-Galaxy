@@ -200,7 +200,10 @@ function drawHud (spectrum) {
 function startMic () {
     if (started) return
     userStartAudio()
-    mic.start()
+    mic.start(
+        () => {},
+        () => { micError = true }
+    )
     started = true
 }
 
