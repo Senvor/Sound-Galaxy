@@ -2,6 +2,10 @@
 
 # Sound Galaxy
 
+**Your mic, turned into a little galaxy.**
+
+Turns microphone input into a moving galaxy of particles in real time.
+
 ![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0B4TE3MN1G/Senvor/Sound-Galaxy)
 
 **[Live Preview](https://soundgalaxy.senvor.dev/)**
@@ -14,6 +18,9 @@
 
 ## What is it?
 Sound Galaxy turns your mic into a little galaxy. Open it, allow the mic, and make some noise. Music, clapping, talking, whatever. The galaxy reacts to the sound in real time.
+
+## Why I Built It
+I wanted to make something you can actually play with instead of just look at. Music already feels like it has colors and movement, so I tried to show that on screen.
 
 ## How it works
 It listens to your mic and splits the sound into 3 parts, each with its own color:
@@ -41,13 +48,20 @@ python -m http.server 8000
 Then open http://localhost:8000
 
 ## Tech Stack
-- p5.js
-- p5.sound (FFT)
-- JavaScript, HTML
-- GitHub Pages
+- **p5.js** - draws the galaxy, trails and stars
+- **p5.sound (FFT)** - reads the mic and splits it into bass, mid and treble
+- **JavaScript, HTML** - the page and the visuals' logic
+- **GitHub Pages** - hosting
 
-## Why I Built It
-I wanted to make something you can actually play with instead of just look at. Music already feels like it has colors and movement, so I tried to show that on screen.
+## Project Structure
+```
+Sound-Galaxy/
+├── index.html    # the page, loads p5.js and p5.sound
+├── script.js     # mic input, FFT and the galaxy visuals
+├── images/       # favicons and the README preview
+├── CNAME         # custom domain for GitHub Pages
+└── LICENSE
+```
 
 ## What I Learned
 - How FFT splits sound into bass, mid and treble
