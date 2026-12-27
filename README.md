@@ -18,7 +18,7 @@ Turns microphone input into a moving galaxy of particles in real time.
 
 ## What is it?
 
-Sound Galaxy turns your mic into a little galaxy. Open it, allow the mic, and make some noise. Music, clapping, talking, whatever. The galaxy reacts to the sound in real time.
+Sound Galaxy turns your Mic into a little Galaxy. Open it, allow the mic, and make some noise. Music, clapping, talking, whatever. The galaxy reacts to the Sound in real time.
 
 It listens to your mic and splits the sound into 3 parts, each with its own color:
 
