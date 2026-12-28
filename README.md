@@ -18,7 +18,7 @@ Turns microphone input into a moving galaxy of particles in real time.
 
 ## What is it?
 
-Sound Galaxy turns your Mic into a little Galaxy. Open it, allow the mic, and make some noise. Music, clapping, talking, whatever. The galaxy reacts to the Sound in real time.
+Sound Galaxy turns your mic into a little galaxy. Open it, allow the mic, and make some noise. Music, clapping, talking, whatever. The galaxy reacts to the sound in real time.
 
 It listens to your mic and splits the sound into 3 parts, each with its own color:
 
@@ -36,7 +36,7 @@ I wanted to make something you can actually play with instead of just looking at
 
 - **Mic auto adjust**, so it works whether you're quiet or loud.
 - **Trails and stars** that follow the movement.
-- **HUD** that shows what's going on.
+- **HUD** with the volume, the loudest pitch in Hz, and a bar for bass, mid and treble.
 - **Help screen** with **H**.
 - **Tap to start** on phones.
 - **Dark and light themes** with the button in the corner. It remembers your pick.
@@ -104,10 +104,6 @@ Sound-Galaxy/
 - How FFT splits sound into bass, mid and treble
 - Mic permissions work differently on phones, which is why you tap to start
 - Making the mic level adjust itself so it doesn't look dead or maxed out
-
-## AI Usage
-
-I used AI to help debug and clean up parts of the code. The idea, design and the way it looks and feels are mine.
 
 ## License
 
